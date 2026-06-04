@@ -1,0 +1,1000 @@
+<html>
+<head>
+<title> Museo Digital-Historia de Mesoamerica </title>
+<meta charset="UTF-8">
+</head>
+<head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Quicksand&display=swap" rel="stylesheet">
+
+<style>
+
+.sala{
+
+    display: none;
+
+    opacity: 0;
+
+    transform: translateY(10px);
+
+    transition: opacity 0.4s ease, transform 0.4s ease;
+
+}
+
+.sala.activa{
+
+    display: block;
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+h1, h2, h3 {
+
+    font-family: 'Cinzel', serif;
+
+}
+
+p, li, a {
+
+    font-family: 'Quicksand', sans-serif;
+
+}
+
+/* BOTONES MUSEO */
+
+button{
+
+    font-family: 'Cinzel', serif;
+
+    background: linear-gradient(145deg, #e6d3b3, #d6be98);
+
+    color: #5C4033;
+
+    border: 2px solid #A67C52;
+
+    padding: 10px 18px;
+
+    margin: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    letter-spacing: 1px;
+
+    box-shadow: 2px 3px 6px rgba(0,0,0,0.2);
+
+    transition: all 0.3s ease;
+
+}
+
+button:hover{
+
+    background: #D6BE98;
+
+    transform: translateY(-2px);
+
+    box-shadow: 4px 6px 10px rgba(0,0,0,0.25);
+
+}
+
+button:active{
+
+    transform: translateY(1px);
+
+    box-shadow: 1px 2px 4px rgba(0,0,0,0.2);
+
+}
+
+.menu-museo{
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+    
+    <audio autoplay loop>
+
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946b6c4fd0.mp3?filename=peaceful-classical-piano-124566.mp3" type="audio/mp3">
+
+</audio>
+    
+
+<h1>𓂃 ࣪˖ Museo Virtual de Mesoamérica ✧</h1>
+<!--Menú-->
+<div class="menu-museo">
+
+    <button onclick="mostrarSala('Sala1')">Sala 1</button>
+
+    <button onclick="mostrarSala('Sala2')">Sala 2</button>
+
+    <button onclick="mostrarSala('Sala3')">Sala 3</button>
+
+    <button onclick="mostrarSala('Sala4')">Sala 4</button>
+
+</div>
+    
+<!--Sala 1-->
+<div id="Sala1" class="sala activa">
+<h2>Sala 1: Mesoamerica - Civilizaciones antes de la llegada de los españoles </h2>
+<h2> Civilizaciones Principales </h2>
+
+
+<img id="imagen" width="400"
+
+src="https://s1.significados.com/foto/mapa-mesoame-rica.jpg?class=article">
+
+<br><br>
+
+<button onclick="anterior()">←</button>
+
+<button onclick="siguiente()">→</button>
+
+<script>
+
+let imagenes = [
+
+"https://s1.significados.com/foto/mapa-mesoame-rica.jpg?class=article",
+
+"https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/bzmgcg4xglwsp22ovrmj",
+
+"https://arqueologiamexicana.mx/sites/default/files/styles/arq750x375/public/zuniga_am178_1.jpg?itok=40b0babm",
+
+"https://upload.wikimedia.org/wikipedia/commons/1/14/Palenque_ruins_web.jpg"
+
+];
+
+let i = 0;
+
+function siguiente() {
+
+  i++;
+
+  if (i >= imagenes.length) {
+
+    i = 0;
+
+  }
+
+  document.getElementById("imagen").src = imagenes[i];
+
+}
+
+function anterior() {
+
+  i--;
+
+  if (i < 0) {
+
+    i = imagenes.length - 1;
+
+  }
+
+  document.getElementById("imagen").src = imagenes[i];
+
+}
+
+
+</script>
+
+<br> </br>
+<br> </br>
+<br> </br>
+
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDj1Hv3oMcQcc1RCuHU3M1R0KgrjDEtQMgBqF1YMxVl9JPERl_PaN04uGo&s=10" width="300">
+
+<h3> Mayas </h3>
+<p> Fueron una civilización avanzada que destacó en astronomía, matemáticas y escritura. Vivieron en el sur de México y Centroamérica.</p>
+
+<br> </br>
+
+<img src=" https://arqueologiamexicana.mx/sites/default/files/styles/arq1200x600/public/comerciovela_ame75_1.jpg?itok=cfN7B-nf" width="300">
+
+<h3> Mexicas </h3>
+<p> También llamados aztecas, fundaron Tenochtitlán y destacaron por su comercio y guerreros.</p>
+
+<br> </br>
+
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxBGDAMctaGZzFyUgEjFu12UTHSK1a0xA5MvsEducI2g&s=10" width="300">
+
+<h3> Olmecas </h3>
+<p> Son considerados la “cultura madre” de Mesoamérica. Son famosos por sus enormes cabezas de piedra.</p>
+
+<br> </br>
+
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXHnmu5kOrYM_yUVD2SoFxDZjtHJvGKZnZ9x42exiPIQ&s=10" width="300">
+
+<h3> Zapotecas </h3>
+<p> Vivieron en Oaxaca y destacaron en agricultura y escritura.</p>
+
+<hr>
+
+<ul>
+    <li>Religion</li>
+    <p>Eran politeístas, es decir, creían en varios dioses relacionados con la lluvia, el sol, la tierra y las cosechas. Realizaban ceremonias y ofrendas.</p>
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT57riw1j94sF-kWBqOTC1aQtwkpyvs-qUfjT1GrS4-yQ&s=10" width="300">
+    
+    <br></br>
+    
+    <li>Comida</li>
+    <p>Su alimentación se basaba en maíz, frijol, chile, calabaza y cacao. También consumían frutas y algunos animales.</p>
+    
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNJnpQmYWJ6n5BCJ5bVEZURyjICAo61-gQHmc91DFK3w&s=10" width="300">
+    
+<br></br>
+    
+    <li>Educacion</li>
+    <p>Los niños aprendían en casa y algunos asistían a escuelas para prepararse en religión, guerra, agricultura o gobierno.</p>
+    
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdZuk3oNrFEPXr5AWTX5KO7bRMuFldUxe3UqH2_CWqIQ&s=10" width="300">
+    
+    <br> </br>
+    
+    <li>Comercio</li>
+    <p> Intercambiaban productos mediante trueque, como alimentos, textiles, obsidiana, jade y cacao.</p>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtBr3FwrA3m4-DpxAIHNC2AedSFv_Pivu6TZztMWX_jQ&s=10" width="300">
+
+</div>
+
+<!--Sala 2-->
+<div id="Sala2" class="sala">
+<h2>Sala 2: La Conquista - Llegada de los españoles </h2>
+
+
+<ul>
+<li>Hernan Cortes </li>
+    <p>conquistador español que llegó a México en 1519 y conquistó Tenochtitlan.</p>
+    <img src="https://www.gaceta.unam.mx/wp-content/uploads/2019/04/190411-cult4-des-f1-hernan-cortes.jpg"width="200" style="margin-bottom: 20px;">
+    <br>
+<li>La Malinche </li>
+    <p>intérprete y consejera de Hernán Cortés; ayudó a comunicar a españoles e indígenas. </p>
+    <img src="https://www.gaceta.unam.mx/wp-content/uploads/2021/02/210215-cultura04-des-f1-di%C3%A1logos-malinche.jpg"width="200" style="margin-bottom: 20px;">
+    <br>
+<li>Encuentro entre españoles e indigenas </li>
+    <p> hubo conflictos y alianzas con los pueblos indígenas, cambiando la historia de Mesoamérica.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3hlKrvNYb7gkVz9ey1X6UjZweMqLMxrMKrkyyECPTyluNQdCvMxFZWHI&s=10"width="200" style="margin-bottom: 20px;">
+    <br>
+<li>Cambios culturales </li>
+    <p> mezcla de costumbres españolas e indígenas que cambió la cultura, idioma y tradiciones.</p>
+
+</ul>
+
+<hr>
+
+<div class="timeline-container">
+
+    <div class="timeline">
+
+        <div class="evento">
+
+            <h3>1519</h3>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Op3dmTMndZjjaoqi6t977MijFxTrrewg_iGhD3PTUXMeDw64BS6Fm5Q&s=10" alt="Hernan Cortes"
+            <p>Llegada de Hernán Cortés</p>
+
+        </div>
+
+        <div class="evento">
+
+            <h3>1519</h3>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4LjXU_HcqUF_vXsaQw_UBpL2OVP92El6R0yz44_zQGw&s=10 " alt="Moctezuma"
+            <p>Encuentro con Moctezuma</p>
+
+        </div>
+
+        <div class="evento">
+
+            <h3>1520</h3>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVZWn3YFBfHGWpK7676Ek0DfXUIpon4O-FfWO50Fv9Kw&s=10 " alt="La noche triste"
+            <p>La Noche Triste</p>
+
+        </div>
+
+        <div class="evento">
+
+            <h3>1521</h3>
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-QHwpZvmdJpDoj1_Z-T7wXH148JGySlPy45_y4IgZw&s=10" alt="Tenochtitlan"
+            <p>Caída de Tenochtitlan</p>
+
+        </div>
+
+        <div class="evento">
+
+            <h3>1524</h3>
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnZMstySZyRBylZkx-Fo9WF-ETuY4oNwXdOrZ3Vx5A8A&s=10" alt="Misioneros"
+            <p>Llegada de misioneros</p>
+
+        </div>
+
+        <div class="evento">
+
+            <h3>1535</h3>
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs4VfuDNyjcS2IbTGr-0ZQKHRA2_hDUUWTRkvYerqVhQ&s=10" alt="Virreinato"
+            <p>Virreinato de Nueva España</p>
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+.timeline-container{
+
+    overflow-x: auto;
+
+    padding: 20px;
+
+}
+
+.timeline{
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+.evento{
+
+    min-width: 320px;
+
+    max-width: 320px;
+
+    background: #E6D3B3;
+
+    border: 2px solid #A67C52;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+    white-space: normal;
+
+}
+
+.evento img{
+    width: 100%;
+height: 180px;
+object-fit: cover;
+border-radius: 10px;
+margin-bottom: 10px;
+}
+
+
+.evento h3{
+
+    margin-bottom: 10px;
+
+}
+
+</style>
+
+</div>
+
+
+<!-- SALA 3 -->
+
+<div id="Sala3" class="sala"><h2>Sala 3: Cambios en la Nueva España</h2>
+
+<h3>Virreinato de la Nueva España</h3>
+<div class="galeria">
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZCGs1M9Mzv4BVTYp4yv5vkE-ar0YelLwzWIbVYu3fbg&s=10">
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnErxbtqpCDMLiUkn2ESRQ6Xw1PF6Cx34kenYAECcGw&s=10">
+
+    
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJilI3guS2fJH2_I8eiPkhTXqzxISd4W9AKLQxYhDVw&s=10 ">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Periodo en que España gobernó México tras la conquista (1535), con cambios políticos, culturales y sociales.</p>
+
+<h3>Iglesias y religion catolica</h3>
+<div class="galeria">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN57KKjqetZAokWm89YiiMUuVmLKZ5NLwQ_STPosDg_Q&s=10 ">
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbLYwkev-NLlohs6rnOo74UuliFSWWH_b3eibuDQW9Tw&s=10">
+
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwL1azAwDZCTzKKtdGUcHPu4S5i9Zl4PMu41EuHfNPgw&s=10">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Los españoles introdujeron el catolicismo y construyeron iglesias; algunas creencias indígenas se mezclaron con esta religión.</p>
+
+<h3>Comida de ambas culturas</h3>
+<div class="galeria">
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbCI1sjB_vw01rpnJ4_rw2zNR7LzD3nVOkNR8jf6sAQ&s=10">
+    
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4m3QzVONDYMW92yWTvECg5rGjvFw8GRNUnshE0Vl9aA&s=10 ">
+
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgOnWUAdNw6z_a2q6m0k8-7XeoBRXtW8Mz5Kc1QSBm3w&s=10">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Se mezclaron alimentos indígenas como maíz, chile y cacao con trigo, arroz, carne y lácteos traídos por los españoles.</p>
+
+<h3>Arquitectura</h3>
+<div class="galeria">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdlTpVQLfCxePkEVG87s4yVqfg0SYhK0Kjh8PXTqTT4g&s=10 ">
+    
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7dXVbDm_KRF79-4avhMaQeEaxZrZG1vUgfqSop7Ymwg&s=10 ">
+
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9vTwj0XuNd0KLH4kzNwg7QQ135J4-n-ab2zjl8e2C0A&s=10">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Se construyeron iglesias y edificios que mezclaban estilos indígenas y europeos.</p>
+
+<h3>Comercio</h3>
+<div class="galeria">
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-vUN7sOa-JQ0VD43bEXKfJWLE_tgHYC9iCYUg_o1u5A&s=10">
+    
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYxeHqJZdMX8yFIaw0mVqSASTcxNGHt-77dxFXavTDQ&s=10 ">
+
+    
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMbdDHLJnMKO3U9uqu3vGgi7WmrlFyYz8tL-CSOK9mQ&s=10 ">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Se comerciaban productos entre regiones; la plata fue uno de los más importantes.</p>
+
+<h3>Educacion y arte</h3>
+<div class="galeria">
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1mX-Itr3C1sZjyx8QEhf6eTYWM67w1hzo_Q3l8csSkg&s=10">
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdw5ul_R6ZJrHMD5QlorTIPqS7zTpc012unZSN9VHT_A&s=10">
+
+    
+
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5q37gPT8tfmw4ro89niUPeEQ8AimAm0wuCixrKRMw5g&s=10">
+
+</div>
+
+<style>
+
+.galeria{
+
+    position: relative;
+
+    width: 300px;
+
+    height: 220px;
+
+    margin: auto;
+
+}
+
+.galeria img{
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    opacity: 0;
+
+    animation: fade 12s infinite;
+
+}
+
+.galeria img:nth-child(1){
+
+    animation-delay: 0s;
+
+}
+
+.galeria img:nth-child(2){
+
+    animation-delay: 4s;
+
+}
+
+.galeria img:nth-child(3){
+
+    animation-delay: 8s;
+
+}
+
+@keyframes fade{
+
+    0% {opacity: 0;}
+
+    10% {opacity: 1;}
+
+    30% {opacity: 1;}
+
+    40% {opacity: 0;}
+
+    100% {opacity: 0;}
+
+}
+
+</style>
+
+<p>Se fundaron escuelas y destacó el arte con influencias europeas e indígenas.</p>
+
+
+</div>
+
+<!-- SALA 4 -->
+<div id="Sala4" class="sala"> <h2>Sala 4: Antes y despues del Virreinato</h2>
+
+
+<table class="tabla">
+
+    <tr>
+        <th>Antes</th>
+        <th>Después</th>
+    </tr>
+
+    <tr>
+        <td><img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuFJhNrO0_4qspSVsZF_X-JBAbeUbldIwsKjUvWJrm8A&s=10" width="120">
+        <br>
+        Religiones indiginas
+        </td>
+        <td><img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqz3m3qnjxnTnLERdab4leNq0bxiqgOBqww69iBXdiZw&s=10" width="120">
+        <br>
+        Catolismo
+        </td>
+    </tr>
+
+    <tr>
+        <td><img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhp_eyDSJzPsztnSHEOUSgYlMSZ8Rlx50MR569KFBdug&s=10" width="120">
+        <br>
+        Lenguas originarias
+        </td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSll-FM8QCoxhnNpNbSuxmcgHbixwIhWErQCkYi8LXjsA&s=10" width="120">
+        <br>
+    Español dominante
+        </td>
+    </tr>
+
+    <tr>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzVfqHANT0PUmmsxkMnsJOI3wK67bQwYzPOkpw5MKo-g&s=10" width="120">
+        <br>
+        Templos
+        </td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiGFqMVUxwbyWX5gxQeygpWXf_TnxdCyNZ2uKtPEqrdg&s=10" width="120">
+        <br>
+        Iglesias
+        </td>
+    </tr>
+
+    <tr>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWU88xX9RX3M2qVAb7cn6NxOGJ0kIKsE-IOzeOWdzaaA&s=10" width="120">
+        <br>
+        Trueque
+        </td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw64S2-93tcwB2iopvJvD7DLBfdTojXoTPxbWyD2swpQ&s=10" width="120">
+        <br>
+        Moneda española
+        </td>
+    </tr>
+
+</table>
+
+<style>
+
+.tabla{
+    width: 95%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background: #E6D3B3;
+}
+
+.tabla th, .tabla td{
+    border: 2px solid #A67C52;
+    padding: 18px 25px;
+    text-align: center;
+}
+
+.tabla th{
+    background: #D6BE98;
+    color: #5C4033;
+}
+
+.tabla img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+</style>
+
+
+
+
+<script>
+
+function mostrarSala(id){
+
+    let salas = document.querySelectorAll(".sala");
+
+    salas.forEach(s => {
+
+        s.classList.remove("activa");
+
+    });
+
+    document.getElementById(id).classList.add("activa");
+
+}
+
+</script>
+
+</body>
+</html>
